@@ -50,6 +50,8 @@ wordpress-lemp/
 │   ├── wordpress-https.conf     # Sitio de Nginx con HTTPS y HTTP/2
 │   ├── seguridad-wordpress.conf # Reglas de seguridad de Nginx
 │   └── ocultar-version.php      # Plugin obligatorio (mu-plugin) para ocultar información
+├── video/
+│   └── screencast.mp4           # Vídeo con las comprobaciones
 ├── auditoria/
 │   ├── wpscan-antes.txt         # Resultado de WPScan antes del refuerzo
 │   └── wpscan-despues.txt       # Resultado de WPScan después del refuerzo
@@ -421,7 +423,9 @@ Además de lo que mide WPScan, he aplicado otras medidas que no se ven desde fue
 
 En el vídeo enseño, por este orden, todas las comprobaciones que pide la práctica:
 
-[Ver el vídeo de la práctica](ENLACE_AL_VIDEO)
+[Ver el vídeo de la práctica](video/screencast.mp4)
+
+El vídeo está en la carpeta `video/` del repositorio. Al abrirlo en GitHub, si no se reproduce directamente, se puede descargar con el botón de descarga.
 
 ## 9. Bibliografía
 
