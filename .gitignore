@@ -1,0 +1,3 @@
+# El .env tiene las contraseñas reales: no se sube
+.env
+.vagrant/
